@@ -272,7 +272,6 @@ QString CoreOptions::set(const QString& name, const QString& value)
     if (name == QStringLiteral("savedata")) {
         return bytesFromString(value, [this](const uint8_t* data, size_t size) {
             tox_options_set_savedata_data(options.get(), data, size);
-            tox_options_set_savedata_length(options.get(), size);
             return QStringLiteral("savedata: byte[%1]").arg(size);
         });
     }

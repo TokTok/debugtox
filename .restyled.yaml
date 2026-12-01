@@ -2,4 +2,22 @@
 restylers:
   - pyment:
       enabled: false
+  - clazy:
+      enabled: false
+  - astyle:
+      image: ghcr.io/toktok/restyler-astyle:v3.6.2
+  - clang-format:
+      image: ghcr.io/toktok/restyler-clang-format:v18.1.8
+  - prettier-json:
+      image: ghcr.io/toktok/restyler-prettier:v3.9.10-6
+  - prettier-markdown:
+      image: ghcr.io/toktok/restyler-prettier:v3.9.10-6
+  - prettier-yaml:
+      image: ghcr.io/toktok/restyler-prettier:v3.9.10-6
+  - shellcheck:
+      image: ghcr.io/toktok/restyler-shellcheck:v0.11.0
+  - shellharden:
+      image: ghcr.io/toktok/restyler-shellharden:v4.3.2
+  - shfmt:
+      image: ghcr.io/toktok/restyler-shfmt:v3.14.1
   - "*"
